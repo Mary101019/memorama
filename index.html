@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama TS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Memorama</h1>
+            <div class="stats">
+                <span>Movimientos: <strong id="moves">0</strong></span>
+                <button id="restart-btn" type="button">Reiniciar</button>
+            </div>
+        </header>
+
+        <section id="board" class="board" aria-label="Tablero de juego"></section>
+        
+        <p id="win-message" class="win-message hidden">
+            ¡Felicidades! Completaste el juego en <span id="final-moves">0</span> movimientos.
+        </p>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
